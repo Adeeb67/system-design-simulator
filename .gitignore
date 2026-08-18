@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+
+# Next.js / Frontend Build Output
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+
+# Python / FastAPI Cache & Storage
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+*.sqlite3
+backend/*.db
+system_design_simulator.db
+
+# Environment & Local Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Scratch & Temporary Files
+scratch/
+scratch_test_auth.py
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
